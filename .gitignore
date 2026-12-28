@@ -2,3 +2,4 @@
 __pycache__/
 seen.json
 *.ps1
+heartbeat.txt
