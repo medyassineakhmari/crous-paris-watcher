@@ -22,7 +22,7 @@ except Exception:
 BASE_URL = "https://trouverunlogement.lescrous.fr"
 SEARCH_URL = os.environ.get(
     "CROUS_SEARCH_URL",
-    "https://trouverunlogement.lescrous.fr/tools/48/search?bounds=2.126691200827313_48.92791313673253_2.510526039694501_48.65287143545865&locationName=Paris",
+    "https://trouverunlogement.lescrous.fr/tools/48/search?bounds=2.247753830045798_48.92498069506148_2.439671249479392_48.78764024651802&locationName=Paris",
 )
 TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 TELEGRAM_CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
